@@ -1,8 +1,8 @@
-Objective:
+# Objective:
 
 To develop a clear product strategy and create essential documentation required in the early stages of product development.
 
-Key Deliverables:
+# Key Deliverables:
 
 Product Requirement Document (PRD): Defines product features, goals, and functionality
 
